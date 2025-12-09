@@ -1,0 +1,445 @@
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+}
+   
+header {
+    width: 100%;
+    background-color: rgb(241, 225, 225);
+    color: rgb(14, 13, 13);
+    display: flex;
+    align-items: center;
+    padding: 0px 20px;
+    position: fixed;   
+    top: 0;           
+    left: 0;
+    z-index: 999; 
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    font-size: 16px;
+    text-transform: uppercase;
+
+}
+
+.search-box input {
+    padding: 9px 18px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+
+.search-box button {
+    padding: 8px 15px;
+    border: none;
+    background-color:rgb(241, 225, 225);
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    
+}
+
+.search-box img{
+    width: 30px;
+    height: 30px;
+}
+nav{
+    margin-left: auto;
+    margin-right: 5%;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+ul.menu > li {
+    position: relative;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+nav ul li a.active{
+    color: red;
+}
+nav ul li a:hover{
+    color: red;
+}
+.banner img {
+    width: 100%;
+    display: block;
+}
+h2{
+    padding: 0 20px;
+}
+
+.products{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 60px;
+}
+.products-1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+}
+.prod {
+    width: 250px;
+    position: relative;
+    border: 1px solid #ccc;   
+    border-radius: 5px;    
+    padding: 0;
+}
+
+.prod .image {
+    width: 100%;
+    display: block;
+}
+
+.image:hover{
+    border: 2px solid rgb(241, 200, 200);
+    box-shadow: 0 0 10px rgba(205, 153, 153, 0.6);
+}
+.new-arrival {
+    position: absolute;
+    top: 0;
+    right: 10px;
+    color: rgb(120, 34, 34);
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+.name {
+    position: absolute;
+    bottom: 25px;
+    left: 10px;
+    color: rgb(17, 17, 17);
+    font-weight: bold;
+    font-size: 10px;
+    text-transform: uppercase;
+    
+}
+
+.price {
+    position: absolute;
+    bottom: 5px;
+    left: 10px;
+    color: #0f0b0b;
+    font-size: 14px;
+}
+
+h3{
+    padding: 0 20px;
+}
+
+footer {
+    background-color: rgb(236, 209, 231);
+    color: black;
+    padding: 30px 0;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer-content h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    margin-top: 10px;
+    font-size: 15px; 
+}
+
+.submenu {
+    margin: 0;
+    padding: 0;
+    top: 105%;
+    left: 0;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgb(236, 209, 231);
+    list-style: none;
+    width: 250px;
+    position: absolute;
+    display: none;
+}
+
+.submenu>li>a {
+    display: block;
+    line-height: 30px;
+    text-decoration: none;
+    border-bottom: 1px solid rgb(6, 6, 6);
+    font-variant: small-caps;
+    padding-left: 5px;
+    color:  black;
+    background: white; 
+}
+
+.submenu>li>a:hover {
+    background-color: rgb(198, 72, 99);
+    color:  white;
+}
+
+ul.menu > li:hover >.submenu {
+    display: block;
+}
+
+.prod-2 {
+    width: 350px;
+    position: relative;
+    border: 1px solid #ccc;   
+    border-radius: 5px;    
+    padding: 0;
+}
+
+.prod-2 .image {
+    width: 100%;
+    display: block;
+}
+
+.card{
+    margin-top: 120px;
+    padding: 0 10px;
+}
+.card a{
+    color: red;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+.card a:hover{
+    color: white;
+    background-color:rgb(228, 98, 143) ;
+}
+
+.infomation{
+    padding: 0 20px;
+}
+
+.infomation p{
+    color: rgb(194, 185, 185);
+}
+.btn{
+    color: white;
+    background-color: #0f0b0b;
+    padding: 10px 25px;
+    cursor: pointer;
+    border-radius: 3px;
+    text-transform: uppercase; 
+    box-shadow: 3px 3px 7px rgba(0,0,0,0.4);             
+}
+.btn:hover{
+    color: white;
+    background-color: rgb(144, 133, 133);                                       
+}
+
+.career-store{
+    display: flex;
+    align-items: flex-start; 
+}
+
+.img-store{
+    width: 100%;
+    display: block;
+}
+article{
+    width: 65%;
+}
+
+aside{
+    width: 30%;
+    border-left: 2px solid #ccc; 
+    padding-left: 20px;
+}
+
+aside hr{
+    border-top: 2px solid #ccc;
+    margin-left: -45px;
+}
+.store{
+    padding: 0 5px;
+}
+
+.btn1{
+    display: inline-block;
+    color: white;
+    background-color: #0f0b0b;
+    padding: 10px 25px;
+    cursor: pointer;
+    border-radius: 3px;
+    text-transform: uppercase; 
+    box-shadow: 3px 3px 7px rgba(0,0,0,0.4);       
+}
+.btn1:hover{
+    color: white(16, 15, 15);
+    background-color: rgb(165, 34, 80);  
+    box-shadow: 0 0 3px rgb(165, 89, 89);   
+    border: #999;                                  
+}
+
+.layout {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container{
+    width: 320px;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    position: absolute;
+    top: 60%;
+    right: 20px; 
+    transform: translateY(-50%);
+
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+    border: 1px solid #ececec;
+}
+
+.container h2{
+    text-align: center;
+    color: red;
+}
+
+.form-group span{
+    color: red;
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    margin-bottom: 10px;
+    display: block;
+}
+
+.form-control{
+    width: 100%;
+    padding: 6px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    outline: none;
+}
+
+.form-control:focus {
+    border: 1px solid rgb(103, 103, 227);
+    box-shadow: 0 0 4px rgb(68, 68, 158);
+}
+.btn2{
+    width: 100%;
+    padding: 8px 20px;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    background-color: white;
+    color: orangered;
+    box-shadow: inset 0 0 20px blue;
+    cursor: pointer;
+}
+
+.btn2:hover{
+    color: blue;
+    box-shadow: inset 0 0 20px orangered;
+}
+
+.container a{
+    text-decoration: none;
+    color: blue;
+}
+
+.container p{
+     text-align: center;
+}
+
+.img2{
+    width: 100%;
+    height: 100vh; 
+    display: block;
+    object-fit: cover;
+}
+
+.cart{
+    padding: 5px 100px;
+}
+.card1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;    
+    margin-top: 100px;
+}
+
+.card1 h2 {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.shipping{
+    font-size: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+    color: black;
+}
+
+.shipping:hover{
+    color: red;
+}
+
+.line {
+    width: 100%;
+    height: 1px;
+    background: #ccc;
+    margin: 40px 0;
+    margin-top: 50px;
+}
+
+
+.total{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.checkout-btn {
+    margin: 40px auto;
+    width: 450px;
+    padding: 25px 0;
+    text-align: center;
+    font-size: 22px;
+    text-transform: uppercase;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    background-color: white;
+    color: orangered;
+    box-shadow: inset 0 0 20px rgb(131, 131, 147);                    
+}
+
+.checkout-btn:hover{
+    color: blue;
+    box-shadow: inset 0 0 20px orangered;
+}
